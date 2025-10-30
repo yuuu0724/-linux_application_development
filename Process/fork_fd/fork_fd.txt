@@ -1,0 +1,2 @@
+this is writen by child process
+this is writen by father process
